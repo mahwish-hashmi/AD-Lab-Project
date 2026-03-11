@@ -79,7 +79,7 @@ app.use((req, res, next) => {
 
 // ================= HOME ROUTE =================
 app.get("/", (req, res) => {
-    res.redirect("/listings");
+   res.redirect("/listings");
 });
 
 // ================= ROUTES =================
